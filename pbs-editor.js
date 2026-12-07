@@ -14,12 +14,8 @@ export const pbsEditorDict = {
   "Physical": "物理",
   "Special": "特殊",
   "Status": "状态",
-
-  // editor.js — entry row
   "Encounter Type": "遭遇类型",
   "Mark the entry with !exclude without deleting it.": "在条目上加 !exclude 标记，且不删除该条目。",
-
-  // editor.js — toolbar
   "Entries per page": "每页条目数",
   "{count} selected": "已选中 {count} 条",
   "Include selected": "包含选中项",
@@ -30,7 +26,6 @@ export const pbsEditorDict = {
   "Discard your local edits to load the disk version, or overwrite the files with your edits.": "放弃你的本地编辑以载入磁盘上的版本，或用你的编辑覆盖这些文件。",
   "Overwrite": "覆盖",
   "The PBS files changed again. Try saving again.": "PBS 文件又被更改了。请再次尝试保存。",
-
   // index.js
   "PBS Editor": "PBS 编辑器",
   "Open PBS Editor": "打开 PBS 编辑器",
@@ -52,6 +47,7 @@ export const pbsEditorDict = {
   "Go to reference": "跳转到引用",
   "Reference": "引用",
   "Resize details": "调整详情宽度",
+  // editor.js — toolbar
   "Search entries...": "搜索条目…",
   "Save": "保存",
   "Discard": "放弃",
@@ -59,28 +55,22 @@ export const pbsEditorDict = {
   "Delete": "删除",
   "All files": "所有文件",
   "Base": "基础",
-
-  // editor.js — tabs
+  // editor.js — states
   "Loading...": "正在加载…",
   "Select a file type.": "请选择文件类型。",
   "No entries in this file.": "此文件中没有条目。",
   "No entries match search.": "没有与搜索匹配的条目。",
-
   // editor.js — context menu
   "Duplicate": "复制",
   "Toggle Exclude": "切换排除状态",
-
   // editor.js — detail
   "[Excluded]": "［已排除］",
-
   // editor.js — save
   "Saved {file}": "已保存 {file}",
   "Save failed: {error}": "保存失败：{error}",
-
   // editor.js — status bar
   "{count} entries": "{count} 个条目",
   "{filtered} / {count}": "{filtered} / {count}",
-
   // editor.js — dialogs
   "Unsaved Changes": "未保存的更改",
   "You have unsaved changes in {fileType}. Discard?": "{fileType} 中有未保存的更改。要放弃吗？",
@@ -90,40 +80,33 @@ export const pbsEditorDict = {
   "Enter name for new {type} entry:": "请输入新建 {type} 条目的名称：",
   "Delete Entry": "删除条目",
   "Delete \"{name}\"? This cannot be undone.": "要删除“{name}”吗？此操作无法撤销。",
-
   // components.js — search
   "Search...": "搜索…",
-
   // components.js — pagination
   "First page": "第一页",
   "Previous page": "上一页",
   "Next page": "下一页",
   "Last page": "最后一页",
   "Page {current} of {total}": "第 {current} 页，共 {total} 页",
-
   // components.js — preview
   "Select an entry to preview": "选择一个条目以预览",
   "No graphic": "无图形",
   "No loader": "无载入器",
   "Not found": "未找到",
   "Select an entry": "选择一个条目",
-
   // components.js — checkbox
   "Yes": "是",
   "No": "否",
-
   // components.js — buttons
   "+ Add": "+ 添加",
   "+ Add EV": "+ 添加 EV",
   "Browse": "浏览",
-
   // components.js — encounter editor
   "Density:": "密度：",
   "Min Lv": "最低等级",
   "Max Lv": "最高等级",
   "+ Add Pokemon": "+ 添加宝可梦",
   "+ Add Encounter Type": "+ 添加遭遇类型",
-
   // components.js — trainer editor
   "Pokemon {n}": "宝可梦 {n}",
   "Species": "种类",
@@ -137,11 +120,9 @@ export const pbsEditorDict = {
   "Shiny": "闪光",
   "IVs": "个体值",
   "EVs": "努力值",
-
   // components.js — pairs/triplets
   "Method": "方式",
   "Param": "参数",
-
   // file-types.js — category labels
   "Pokemon": "宝可梦",
   "Forms": "形态",
@@ -153,7 +134,6 @@ export const pbsEditorDict = {
   "Town Map": "城镇地图",
   "TM": "TM",
   "Abilities": "特性",
-
   // file-types.js — section labels
   "Basic": "基础",
   "Stats": "能力值",
@@ -164,7 +144,6 @@ export const pbsEditorDict = {
   "Moves & Evolution": "招式与进化",
   "Other": "其他",
   "Trainer Info": "训练家信息",
-
   // file-types.js — field labels
   "Name": "名称",
   "Internal Name": "内部名称",
@@ -232,7 +211,6 @@ export const pbsEditorDict = {
   "Victory BGM": "胜利 BGM",
   "Intro BGM": "开场 BGM",
   "Filename": "文件名",
-
   // file-types.js — column labels
   "Internal": "内部",
   "Cat": "分类",
@@ -246,7 +224,6 @@ export const pbsEditorDict = {
   "Index": "索引",
   "ID": "ID",
   "Map": "地图",
-
   // file-types.js — graphic labels
   "Front": "正面",
   "Back": "背面",
