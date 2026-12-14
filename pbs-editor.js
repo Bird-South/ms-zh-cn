@@ -9,7 +9,7 @@
  * 再以 `...pbsEditorDict` 合并进整个应用的 zh-CN locale。
  */
 
-export const pbsEditorDict = export default {
+export const pbsEditorDict =  {
   "Resize {column}": "调整 {column} 的宽度",
   "Physical": "物理",
   "Special": "特殊",
