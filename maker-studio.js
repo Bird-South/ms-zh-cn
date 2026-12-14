@@ -2529,7 +2529,7 @@ export const makerStudioDict = {
   "State Guards": "状态防护",
   "State ranks": "状态等级",
   "States": "状态",
-  "Stats": "能力值",
+  "Stats": "状态",
   "Status": "状态",
   "step": "单步",
   "Step": "运行单帧",
@@ -3023,5 +3023,13 @@ export const makerStudioDict = {
   "Zoom out": "缩小",
   "Zoom Out": "缩小",
   "Zoom X": "缩放 X",
-  "Zoom Y": "缩放 Y"
-}
+  "Zoom Y": "缩放 Y",
+
+  //补齐官方未添加的键值对
+  "Next Frame": "下一个帧",
+  "Previous Frame": "上一帧",
+  "Next Horizontal Frame": "下一水平帧",
+  "Previous Horizontal Frame": "上一水平帧",
+  "Next Vertical Frame": "下一垂直帧",
+  "Previous Vertical Frame": "上一垂直帧"
+};
